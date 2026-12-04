@@ -100,7 +100,9 @@ Pull request!
 - [Figr](https://www.figr.app) | Unit conversion tool
 - [Maccy](https://maccy.app) | Clipboard manager
 - [Pesty](https://github.com/momenbasel/pesty) | Native open-source clipboard manager, color-coded clipboard strip with pinboards, instant search and keyboard pasting
-- [Raycast](https://www.raycast.com) | Replaces spotlight with a great extension store
+- [Raycast](https://www.raycast.com)
+- [SnapApp](https://snapapp.im/) | Native macOS snipping & annotation app in the menu bar with arrows, blur, redaction, and offline OCR (direct download, Homebrew Cask, or Mac App Store)
+ | Replaces spotlight with a great extension store
 - [💰 Forklift](https://binarynights.com) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
 - [💰 Hazeover](https://hazeover.com) | Dim the entire windows except for the app in focus
 - [💰 Transmit](https://panic.com/transmit/) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
