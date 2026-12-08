@@ -101,6 +101,7 @@ Pull request!
 - [Maccy](https://maccy.app) | Clipboard manager
 - [Pesty](https://github.com/momenbasel/pesty) | Native open-source clipboard manager, color-coded clipboard strip with pinboards, instant search and keyboard pasting
 - [Raycast](https://www.raycast.com) | Replaces spotlight with a great extension store
+- [SnapApp](https://snapapp.im) | Native macOS 14+ snipping and annotation tool (free capture, Formal/Doodle arrows, shapes, text, and copy; optional Pro adds blur, solid redaction, offline OCR, and numbered steps; also via `brew install --cask founden-bot/tap/snapapp`)
 - [💰 Forklift](https://binarynights.com) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
 - [💰 Hazeover](https://hazeover.com) | Dim the entire windows except for the app in focus
 - [💰 Transmit](https://panic.com/transmit/) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
